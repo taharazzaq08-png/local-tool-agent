@@ -73,4 +73,4 @@ python agent_native.py
 
 - Add a third tool and re-test both approaches as tool count grows
 - Add embedding-based tool retrieval for a larger tool inventory
-- Combine this with the [RAG project]([(https://github.com/taharazzaq08-png/local-rag-pipeline)]) — document search as one callable tool among several
+- Combine this with the RAG project — document search as one callable tool among several
